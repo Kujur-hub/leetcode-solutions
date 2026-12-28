@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0015-3sum) |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/Kujur-hub/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
 |  |
 | ------- |
@@ -29,4 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0509-fibonacci-number) |
+## Hash Table
+|  |
+| ------- |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/Kujur-hub/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
+## Counting
+|  |
+| ------- |
+| [4038-count-integers-appearing-in-a-single-block](https://github.com/Kujur-hub/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 <!---LeetCode Topics End-->
