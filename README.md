@@ -5,11 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0015-3sum) |
+| [0283-move-zeroes](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Kujur-hub/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0015-3sum) |
+| [0283-move-zeroes](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
