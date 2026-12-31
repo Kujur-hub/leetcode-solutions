@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0015-3sum) |
 | [0283-move-zeroes](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kujur-hub/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3731-find-missing-elements](https://github.com/Kujur-hub/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Kujur-hub/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Two Pointers
 |  |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Kujur-hub/leetcode-solutions/tree/master/0015-3sum) |
+| [3731-find-missing-elements](https://github.com/Kujur-hub/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
 | ------- |
@@ -37,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kujur-hub/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3731-find-missing-elements](https://github.com/Kujur-hub/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Kujur-hub/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Counting
 |  |
