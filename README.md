@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kujur-hub/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kujur-hub/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3731-find-missing-elements](https://github.com/Kujur-hub/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Kujur-hub/leetcode-solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kujur-hub/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Kujur-hub/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Binary Search
 |  |
